@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv*/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+outputs/
+data/raw/
+*.keras
+*.h5
+*.tflite

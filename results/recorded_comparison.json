@@ -1,0 +1,126 @@
+{
+  "threshold": 0.5,
+  "positive_class": "PNEUMONIA",
+  "selection": "largest validation positive-class F1",
+  "validation": {
+    "simple_cnn": {
+      "accuracy": 0.7267144319344934,
+      "balanced_accuracy": 0.5,
+      "precision": 0.7267144319344934,
+      "recall": 1.0,
+      "f1": 0.8417308832246592,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          0,
+          267
+        ],
+        [
+          0,
+          710
+        ]
+      ]
+    },
+    "regularized_cnn": {
+      "accuracy": 0.9570112589559877,
+      "balanced_accuracy": 0.9610750646199293,
+      "precision": 0.9883040935672515,
+      "recall": 0.952112676056338,
+      "f1": 0.96987087517934,
+      "roc_auc": 0.9937384607269083,
+      "confusion_matrix": [
+        [
+          259,
+          8
+        ],
+        [
+          34,
+          676
+        ]
+      ]
+    },
+    "resnet50": {
+      "accuracy": 0.9600818833162743,
+      "balanced_accuracy": 0.9503349686131772,
+      "precision": 0.9732016925246827,
+      "recall": 0.971830985915493,
+      "f1": 0.9725158562367865,
+      "roc_auc": 0.9915176451970248,
+      "confusion_matrix": [
+        [
+          248,
+          19
+        ],
+        [
+          20,
+          690
+        ]
+      ]
+    }
+  },
+  "test": {
+    "simple_cnn": {
+      "accuracy": 0.625,
+      "balanced_accuracy": 0.5,
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692307692307693,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          0,
+          234
+        ],
+        [
+          0,
+          390
+        ]
+      ]
+    },
+    "regularized_cnn": {
+      "accuracy": 0.8205128205128205,
+      "balanced_accuracy": 0.7726495726495727,
+      "precision": 0.7932489451476793,
+      "recall": 0.9641025641025641,
+      "f1": 0.8703703703703703,
+      "roc_auc": 0.9420337497260575,
+      "confusion_matrix": [
+        [
+          136,
+          98
+        ],
+        [
+          14,
+          376
+        ]
+      ]
+    },
+    "resnet50": {
+      "accuracy": 0.8573717948717948,
+      "balanced_accuracy": 0.8158119658119658,
+      "precision": 0.8236559139784946,
+      "recall": 0.982051282051282,
+      "f1": 0.895906432748538,
+      "roc_auc": 0.9501588866973483,
+      "confusion_matrix": [
+        [
+          152,
+          82
+        ],
+        [
+          7,
+          383
+        ]
+      ]
+    }
+  },
+  "counts": {
+    "source_train": 5232,
+    "source_test": 624,
+    "train_rows_matching_test_filename_group": 457,
+    "retained_train": 4753,
+    "fit": 3776,
+    "validation": 977,
+    "test_duplicate_rows_as_supplied": 6
+  }
+}

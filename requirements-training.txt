@@ -1,0 +1,6 @@
+# Install this in a separate Python 3.12 environment for training.
+tensorflow==2.21.0
+numpy>=1.26,<2.3
+pandas==2.2.3
+scikit-learn>=1.6,<1.9
+matplotlib>=3.9,<3.11
