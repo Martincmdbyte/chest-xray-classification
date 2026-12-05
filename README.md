@@ -30,7 +30,3 @@ Use a separate Python 3.12 environment and install `requirements-training.txt`. 
 The original training ran on a Colab T4. The quick comparison above uses its aggregate results. Images, individual predictions, and weights are not included. The project began as a Dataquest CNN capstone; the scripts and walkthrough are AI-assisted adaptations of the original study.
 
 Image source: Daniel Kermany, Kang Zhang, and Michael Goldbaum, [Labeled OCT and Chest X-Ray Images for Classification, version 2](https://data.mendeley.com/datasets/rscbjbr9sj/2). Use the chest X-ray class folders for this project.
-
-## Version 2
-
-[v2/](v2/) re-analyses the 624 saved test probabilities without retraining. The original files above are unchanged. It adds bootstrap 95% intervals, and it chooses thresholds on one half of the images and scores them on the other half. With a threshold that keeps at least 95% sensitivity, ResNet50 flagged 48 normal images instead of 82, but missed 21 pneumonia images instead of 7. Version 2 was written with help from an AI assistant. See the [version 2 README](v2/README.md) for the full trade-off and its limits.
