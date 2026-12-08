@@ -27,6 +27,6 @@ python audit.py
 
 Use a separate Python 3.12 environment and install `requirements-training.txt`. Set `IMAGE_FOLDER` at the top of [train.py](train.py) to the dataset folder. It needs `train/NORMAL`, `train/PNEUMONIA`, `test/NORMAL`, and `test/PNEUMONIA`. Then run `python train.py`. ResNet50 downloads ImageNet weights on its first run.
 
-The original training ran on a Colab T4. The quick comparison above uses its aggregate results. Images, individual predictions, and weights are not included. The project began as a Dataquest CNN capstone; the scripts and walkthrough are AI-assisted adaptations of the original study.
+The original training ran on a Colab T4 as part of a Dataquest CNN capstone. The comparison above uses aggregate results from that run. Images, individual predictions, and weights are not included.
 
 Image source: Daniel Kermany, Kang Zhang, and Michael Goldbaum, [Labeled OCT and Chest X-Ray Images for Classification, version 2](https://data.mendeley.com/datasets/rscbjbr9sj/2). Use the chest X-ray class folders for this project.
